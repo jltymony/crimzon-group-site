@@ -1,0 +1,410 @@
+/* ------------------------------
+   GLOBAL STYLES
+------------------------------ */
+
+:root {
+    --crest-navy: #1C1F2A;
+    --crest-red: #B32026;
+
+    --text-dark: #1E1E1E;
+    --text-light: #ffffff;
+    --base-1: #f7f7f7;
+    --base-2: #ececec;
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-dark);
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Cinzel', serif;
+    margin: 0;
+}
+
+/* ------------------------------
+   HERO SECTION
+------------------------------ */
+
+.hero {
+    background: var(--crest-navy);
+    color: var(--text-light);
+    padding: 140px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 1.6rem;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.tagline {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 1.1rem;
+}
+
+.hero-buttons {
+    margin-bottom: 25px;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 5px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: var(--crest-red);
+    color: var(--text-light);
+}
+
+.btn-secondary {
+    border: 2px solid var(--text-light);
+    color: var(--text-light);
+}
+
+.microtrust {
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+.contact-line {
+    margin-top: 8px;
+    font-size: 0.95rem;
+}
+/* HERO TWO-COLUMN LAYOUT */
+.hero-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-left {
+    z-index: 2;
+}
+
+.hero-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-crest .hero-crest {
+    display: block;
+    width: 420px;   /* was 260px → now bold and authoritative */
+    max-width: 100%;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.35));
+}
+
+
+@media (max-width: 768px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-right {
+        margin-top: 30px;
+    }
+
+    .hero-crest {
+        width: 200px;
+    }
+}
+
+/* ------------------------------
+   SERVICES SECTION
+------------------------------ */
+
+.services {
+    background: var(--base-1);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.service-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ------------------------------
+   CREDIBILITY SECTION
+------------------------------ */
+
+.credibility {
+    background: var(--base-2);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.credibility h2 {
+    font-size: 2.2rem;
+    margin-bottom: 25px;
+}
+
+.credibility-intro {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.credibility-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 35px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.credibility-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.credibility-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+}
+
+.credibility-card p {
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.credibility-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* ------------------------------
+   GUIDING PRINCIPLES SECTION
+------------------------------ */
+
+.principles {
+    background: var(--crest-navy);
+    color: var(--text-light);
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.principles h2 {
+    font-size: 2.2rem;
+    margin-bottom: 50px;
+}
+
+.principles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.principle-card {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 30px 25px;
+    border-radius: 8px;
+    backdrop-filter: blur(4px);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.principle-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    font-family: 'Cinzel', serif;
+}
+
+.principle-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.principle-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+/* ------------------------------
+   ABOUT SECTION
+------------------------------ */
+
+.about {
+    background: #ffffff;
+    padding: 120px 20px;
+}
+
+.about-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.about-content h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.about-content h3 {
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+    font-family: 'Cinzel', serif;
+}
+
+.about-content p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.about-btn {
+    display: inline-block;
+    padding: 12px 28px;
+}
+
+
+/* ------------------------------
+   CONTACT SECTION
+------------------------------ */
+
+.contact {
+    background: var(--crest-red);
+    color: var(--text-light);
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.contact-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact h2 {
+    font-size: 2.4rem;
+    margin-bottom: 20px;
+}
+
+.contact-subtext {
+    font-size: 1.2rem;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.contact-btn {
+    display: inline-block;
+    padding: 14px 32px;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+}
+
+.contact-details p {
+    margin: 8px 0;
+    font-size: 1.05rem;
+}
+
+/* ------------------------------
+   FOOTER
+------------------------------ */
+
+.footer {
+    background: var(--crest-navy);
+    color: var(--text-light);
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.footer-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.footer p {
+    margin: 6px 0;
+    font-size: 0.95rem;
+}
+
+.footer-links a {
+    color: var(--text-light);
+    text-decoration: none;
+    margin: 0 6px;
+    opacity: 0.85;
+    transition: opacity 0.2s ease;
+}
+
+.footer-links a:hover {
+    opacity: 1;
+}
+
+/* ------------------------------
+   Crest Image Styling
+------------------------------ */
+.hero-crest {
+    display: block;
+    width: 340px;   /* increase from 260px */
+    max-width: 100%;
+    filter: drop-shadow(0 6px 12px rgba(0,0,0,0.25));
+}
+
